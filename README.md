@@ -1,6 +1,6 @@
-# Олексій
+# Alex
 
-Київ. Роблю веб-додатки цілком: вітрина, кабінет, адмінка і API до них. Найчастіше магазини і внутрішні сервіси, інтерфейс українською і англійською.
+Kyiv. I build web apps end to end: storefront, user account, admin, and the API behind them. Mostly online shops and internal tools, with the UI in Ukrainian and English.
 
 | <img src="src/img/444.png" alt="Developer Setup" width="800"/> | <img src="src/img/106L.gif" alt="Developer Animation" width="250"/> |
 | :---- | ---: |
@@ -42,7 +42,7 @@
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-Фронт на React і TypeScript: менші проєкти на Vite, більші на Next.js. Бекенд на Node.js — Express або NestJS, PostgreSQL через Prisma, Redis для кешу. Логін і ролі, кошик, замовлення, оплата, листи, сокети. Піднімаю в Docker. Тести — Vitest, Jest, Playwright.
+Frontend is React and TypeScript: smaller projects on Vite, larger ones on Next.js. Backend is Node.js, Express or NestJS, PostgreSQL with Prisma, Redis for cache. Auth and roles, cart, orders, payments, email, sockets. I run it in Docker. Tests with Vitest, Jest, and Playwright.
 
 Telegram: https://t.me/Alex_Green_dev
-Пошта: alekseylobkodev@ukr.net
+Email: alekseylobkodev@ukr.net
