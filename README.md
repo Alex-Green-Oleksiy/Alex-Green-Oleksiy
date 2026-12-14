@@ -1,5 +1,10 @@
 # Alex
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E6E6E6&background=00000000&center=false&vCenter=true&width=680&height=36&lines=React+and+TypeScript;Next.js+and+Vite;Node%2C+NestJS%2C+Express;Postgres%2C+Prisma%2C+Redis">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=1C1C1C&background=00000000&center=false&vCenter=true&width=680&height=36&lines=React+and+TypeScript;Next.js+and+Vite;Node%2C+NestJS%2C+Express;Postgres%2C+Prisma%2C+Redis" alt="React, TypeScript, Node.js" />
+</picture>
+
 Kyiv. I build web apps end to end: storefront, user account, admin, and the API behind them. Mostly online shops and internal tools, with the UI in Ukrainian and English.
 
 | <img src="src/img/444.png" alt="Developer Setup" width="800"/> | <img src="src/img/106L.gif" alt="Developer Animation" width="250"/> |
